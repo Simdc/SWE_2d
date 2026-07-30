@@ -1,4 +1,8 @@
 numpy
 matplotlib
+<<<<<<< HEAD
 scipy
 h5py
+=======
+scipy
+>>>>>>> origin/main
